@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= filename.replace(".txt","") %></title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="main min-h-screen w-screen bg-zinc-900 text-white">
+        <a class="block text-xl text-blue-500 px-10 py-1" href="/">Go back to home</a>
+        <h1 class="px-10 block py-5 text-3xl tracking-tighter"><%= filename.replace(".txt","") %></h1>
+        <p class="px-10  block text-xl"><%= filedata %></p>
+    </div>
+</body>
+</html>
